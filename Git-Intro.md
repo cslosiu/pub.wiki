@@ -1,3 +1,6 @@
+# BOOK
+- https://git-scm.com/book/zh-tw/v2
+
 # Git 基礎操作流轉圖
 - 這是最經典的 Git 工作流，描述了從修改檔案到正式提交的過程。
 
